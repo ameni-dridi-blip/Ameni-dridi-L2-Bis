@@ -1,0 +1,20 @@
+:root { --accent: #5b3a8e; --fond: #f6f4fa; --texte: #1c2230; --carte: #ffffff; }
+* { box-sizing: border-box; }
+body { max-width: 60rem; margin: 0 auto; padding: 1rem; font-family: "Segoe UI", sans-serif; line-height: 1.6; background: var(--fond); color: var(--texte); }
+h1, h2 { font-family: Georgia, serif; line-height: 1.2; }
+a { color: var(--accent); }
+input, select, textarea, button { font: inherit; padding: .5rem .8rem; border: 1px solid #777; border-radius: .3rem; max-width: 100%; }
+button { background: var(--accent); border-color: var(--accent); color: #fff; cursor: pointer; }
+label { display: block; margin-top: .6rem; }
+img { max-width: 100%; }
+
+header { text-align: center; }
+header img { border-radius: 50%; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+section { background: var(--carte); padding: 1rem; margin-top: 1rem; border-radius: .5rem; }
+.grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .5rem; padding-left: 1.2rem; }
+input, textarea { width: 100%; }
+#haut { position: fixed; right: 1rem; bottom: 1rem; }
+body.sombre { --fond: #171421; --carte: #242033; --texte: #f1eff7; }
+.sombre a { color: #cbb2f5; }
+@media (max-width: 600px) { nav { flex-direction: column; align-items: center; } }
