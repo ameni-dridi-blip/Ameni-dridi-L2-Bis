@@ -1,0 +1,16 @@
+:root { --accent: #1f6f54; --fond: #f2f7f4; --texte: #1c2230; --carte: #ffffff; }
+* { box-sizing: border-box; }
+body { max-width: 60rem; margin: 0 auto; padding: 1rem; font-family: "Segoe UI", sans-serif; line-height: 1.6; background: var(--fond); color: var(--texte); }
+h1, h2 { font-family: Georgia, serif; line-height: 1.2; }
+a { color: var(--accent); }
+input, select, textarea, button { font: inherit; padding: .5rem .8rem; border: 1px solid #777; border-radius: .3rem; max-width: 100%; }
+button { background: var(--accent); border-color: var(--accent); color: #fff; cursor: pointer; }
+label { display: block; margin-top: .6rem; }
+img { max-width: 100%; }
+
+ul { list-style: none; padding: 0; }
+li { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; padding: .5rem 0; border-bottom: 1px solid #ccc; }
+li span { flex: 1; overflow-wrap: anywhere; }
+li.faite span { text-decoration: line-through; color: #555; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+@media (max-width: 500px) { #saisie { width: 100%; } }
