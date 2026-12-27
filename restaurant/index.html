@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dar Yasmine - Restaurant tunisien</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <p><a href="../index.html">Retour à l’accueil</a></p>
+    <header>
+      <h1>Dar Yasmine</h1>
+      <button
+        type="button"
+        id="hamburger"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        ☰ Menu
+      </button>
+      <nav id="menu">
+        <a href="#accueil">Accueil</a> <a href="#carte">Carte</a>
+        <a href="#apropos">À propos</a> <a href="#reservation">Réservation</a>
+      </nav>
+    </header>
+    <main>
+      <section id="accueil">
+        <h2>La cuisine tunisienne comme à la maison</h2>
+        <p>Des plats préparés chaque jour avec des produits du marché.</p>
+      </section>
+      <section id="carte">
+        <h2>La carte</h2>
+        <div class="plats">
+          <article>
+            <img
+              src="couscous.jpg"
+              alt="Illustration : Couscous à l’agneau"
+              width="240"
+              height="180"
+            />
+            <h3>Couscous à l’agneau</h3>
+            <p>22 DT</p>
+          </article>
+          <article>
+            <img
+              src="brik.jpg"
+              alt="Illustration : Brik à l’œuf"
+              width="240"
+              height="180"
+            />
+            <h3>Brik à l’œuf</h3>
+            <p>6 DT</p>
+          </article>
+          <article>
+            <img
+              src="ojja.jpg"
+              alt="Illustration : Ojja merguez"
+              width="240"
+              height="180"
+            />
+            <h3>Ojja merguez</h3>
+            <p>14 DT</p>
+          </article>
+        </div>
+      </section>
+      <section id="apropos">
+        <h2>À propos</h2>
+        <p>Dar Yasmine est un restaurant imaginaire, créé pour ce projet.</p>
+      </section>
+      <section id="reservation">
+        <h2>Réservation</h2>
+        <form id="formulaire" novalidate>
+          <label for="nom">Nom</label> <input id="nom" />
+          <label for="date">Date</label> <input id="date" type="date" />
+          <label for="personnes">Nombre de personnes (1 à 12)</label>
+          <input id="personnes" type="number" min="1" max="12" />
+          <p><button type="submit">Réserver</button></p>
+          <p id="retour" role="status"></p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>Ouvert du mardi au dimanche, de 12 h à 23 h.</p>
+      <address>La Manouba, Tunisie</address>
+    </footer>
+  </body>
+</html>
