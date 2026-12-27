@@ -1,0 +1,14 @@
+:root { --accent: #8a3b12; --fond: #fbf5f0; --texte: #1c2230; --carte: #ffffff; }
+* { box-sizing: border-box; }
+body { max-width: 60rem; margin: 0 auto; padding: 1rem; font-family: "Segoe UI", sans-serif; line-height: 1.6; background: var(--fond); color: var(--texte); }
+h1, h2 { font-family: Georgia, serif; line-height: 1.2; }
+a { color: var(--accent); }
+input, select, textarea, button { font: inherit; padding: .5rem .8rem; border: 1px solid #777; border-radius: .3rem; max-width: 100%; }
+button { background: var(--accent); border-color: var(--accent); color: #fff; cursor: pointer; }
+label { display: block; margin-top: .6rem; }
+img { max-width: 100%; }
+
+main { max-width: 25rem; margin: auto; }
+input, select { width: 100%; }
+#resultat { font-size: 1.5rem; font-weight: bold; }
+@media (max-width: 400px) { #resultat { font-size: 1.2rem; } }
