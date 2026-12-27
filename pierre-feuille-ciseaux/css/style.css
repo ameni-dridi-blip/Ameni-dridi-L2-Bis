@@ -1,0 +1,18 @@
+:root { --accent: #a1215b; --fond: #fbf2f6; --texte: #1c2230; --carte: #ffffff; }
+* { box-sizing: border-box; }
+body { max-width: 60rem; margin: 0 auto; padding: 1rem; font-family: "Segoe UI", sans-serif; line-height: 1.6; background: var(--fond); color: var(--texte); }
+h1, h2 { font-family: Georgia, serif; line-height: 1.2; }
+a { color: var(--accent); }
+input, select, textarea, button { font: inherit; padding: .5rem .8rem; border: 1px solid #777; border-radius: .3rem; max-width: 100%; }
+button { background: var(--accent); border-color: var(--accent); color: #fff; cursor: pointer; }
+label { display: block; margin-top: .6rem; }
+img { max-width: 100%; }
+
+main { text-align: center; }
+.choix { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+.choix button { font-size: 1.4rem; transition: transform .2s; }
+.choix button:hover { transform: scale(1.1); }
+button:disabled { opacity: .5; cursor: default; }
+#score { font-size: 1.5rem; font-weight: bold; }
+ol { display: inline-block; text-align: left; }
+@media (max-width: 500px) { .choix { flex-direction: column; } }
