@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV d’Ameni Dridi</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<p><a href="../index.html">Retour à l’accueil</a></p>
+<header>
+  <img src="images/avatar.svg" alt="Portrait d’Ameni Dridi" width="120" height="120">
+  <h1>Ameni Dridi</h1>
+  <p>Étudiante en Business Computing. Objectif : avocate et femme d’affaires.</p>
+  <button type="button" id="theme">Mode sombre</button>
+</header>
+<nav>
+  <a href="#formation">Formation</a> <a href="#experience">Expérience</a>
+  <a href="#competences">Compétences</a> <a href="#projets">Projets</a> <a href="#contact">Contact</a>
+</nav>
+<main>
+  <section id="formation">
+    <h2>Formation</h2>
+    <p>2025-2027 : Business Computing, ESEN Manouba</p>
+    <p>2025 : Baccalauréat économie et gestion</p>
+  </section>
+  <section id="experience">
+    <h2>Expérience</h2>
+    <p>Stage d’un mois au service client, STB</p>
+  </section>
+  <section id="competences">
+    <h2>Compétences</h2>
+    <ul class="grille">
+      <li>Python (certificat)</li>
+      <li>HTML, CSS, JavaScript</li>
+      <li>Analyse de données</li>
+      <li>Marketing digital (certificat)</li>
+      <li>Montage vidéo (certificat)</li>
+      <li>Arabe, français, anglais</li>
+    </ul>
+  </section>
+  <section id="projets">
+    <h2>Projets</h2>
+    <p><a href="../index.html">Mini-projets web : restaurant, tâches, convertisseur et jeu</a></p>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><a href="https://www.linkedin.com/in/ameni-dridi-101920448/">Mon profil LinkedIn</a></p>
+    <form id="formulaire" novalidate>
+      <label for="nom">Nom</label> <input id="nom" required>
+      <label for="email">E-mail</label> <input id="email" type="email" required>
+      <label for="message">Message</label> <textarea id="message" rows="4" required></textarea>
+      <p><button type="submit">Vérifier le message</button></p>
+      <p id="retour" role="status"></p>
+    </form>
+  </section>
+</main>
+<button type="button" id="haut" hidden>Retour en haut</button>
+</body>
+</html>
